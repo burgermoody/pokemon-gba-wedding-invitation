@@ -764,16 +764,20 @@ body {
 }
 
 .invite-names {
-  font-size: 24px;
+  font-family: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+  font-size: 26px;
   font-weight: 800;
-  color: var(--crimson);
-  margin: 4px 0 8px;
+  letter-spacing: 3px;
+  color: #7c1820;
+  margin: 6px 0 8px;
 }
 
 .invite-date-big {
-  font-size: 20px;
+  font-family: Georgia, "Songti SC", serif;
+  font-size: 21px;
   font-weight: 700;
-  color: #7c2d12;
+  letter-spacing: 1.5px;
+  color: #8f6528;
   margin-bottom: 4px;
 }
 
@@ -888,10 +892,10 @@ body {
 
 .poster-preview-img {
   width: 100%;
-  max-width: 310px;
-  border-radius: 12px;
-  border: 2px solid #c89b54;
-  box-shadow: 0 12px 28px rgba(80, 20, 24, 0.25);
+  max-width: 318px;
+  border-radius: 10px;
+  border: 1px solid rgba(200, 155, 84, 0.35);
+  box-shadow: 0 12px 30px rgba(74, 42, 24, 0.18);
   display: block;
   user-select: auto;
   -webkit-touch-callout: default;
@@ -1627,12 +1631,12 @@ body {
   color: #9c887a;
 }
 
-/* ===== 专属全屏长辈关怀模式：高对比宣纸大字电子请帖 ===== */
+/* ===== 专属全屏长辈关怀模式：新中式杂志高定宣纸电子请帖 ===== */
 .elder-view {
   display: none;
   width: 100%;
-  max-width: 560px;
-  padding-bottom: 24px;
+  max-width: 540px;
+  padding-bottom: 28px;
 }
 
 .elder-view.active {
@@ -1657,207 +1661,418 @@ body {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
-  margin-bottom: 12px;
-  padding: 8px;
-  background: rgba(127, 29, 29, 0.92);
-  border: 1.5px solid #e6c278;
+  margin-bottom: 14px;
+  padding: 7px;
+  background: rgba(68, 13, 20, 0.92);
+  border: 1px solid rgba(217, 181, 113, 0.72);
   border-radius: 14px;
-  backdrop-filter: blur(8px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.42);
 }
 
 .elder-bar-btn {
-  border: 1px solid rgba(254, 240, 138, 0.45);
-  background: rgba(255, 251, 235, 0.14);
-  color: #fffbeb;
+  border: 1px solid rgba(217, 181, 113, 0.42);
+  background: rgba(255, 248, 234, 0.1);
+  color: #fdf5e4;
   border-radius: 10px;
   padding: 9px 6px;
-  font-size: 13.5px;
-  font-weight: 800;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
   cursor: pointer;
+  transition: filter 0.15s, transform 0.12s;
+}
+
+.elder-bar-btn:active {
+  transform: scale(0.97);
 }
 
 .elder-bar-btn.switch-game {
-  background: linear-gradient(135deg, #4f46e5, #3730a3);
-  border-color: #c7d2fe;
+  background: linear-gradient(135deg, #25293a 0%, #141722 100%);
+  border-color: rgba(217, 181, 113, 0.65);
+  color: #f6dfad;
 }
 
 .elder-sheet {
-  background: linear-gradient(180deg, #fffdf8 0%, #fcf4e6 100%);
-  color: #241916;
-  border: 2.5px solid #c89b54;
+  background: linear-gradient(180deg, #fdfaf3 0%, #f6eddc 100%);
+  color: #2b1f1c;
+  border: 1.5px solid #cba25c;
   border-radius: 20px;
-  padding: 12px;
-  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45);
+  padding: 10px;
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(255, 250, 240, 0.45) inset;
 }
 
 .elder-border-frame {
-  border: 1.5px solid rgba(200, 155, 84, 0.7);
-  border-radius: 14px;
-  padding: 20px 16px 24px;
+  position: relative;
+  border: 1px solid rgba(196, 156, 92, 0.58);
+  border-radius: 13px;
+  padding: 26px 18px 26px;
   text-align: center;
+  overflow: hidden;
 }
 
-.elder-top-ornament {
-  display: inline-block;
-  background: #a8202b;
-  color: #fff7e6;
-  font-size: 15px;
+.elder-header-crest {
+  margin-bottom: 18px;
+}
+
+.elder-en-kicker {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 3.6px;
+  color: #a1783c;
+  margin-bottom: 10px;
+}
+
+.elder-seal-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 9px;
+}
+
+.elder-hairline {
+  flex: 1;
+  max-width: 96px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(184, 139, 68, 0.72), transparent);
+}
+
+.elder-xi-seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #9a1b24 0%, #6d0f17 100%);
+  color: #f8e3b4;
+  font-family: "Songti SC", "STSong", "SimSun", serif;
+  font-size: 24px;
   font-weight: 800;
-  letter-spacing: 3px;
-  padding: 6px 20px;
-  border-radius: 999px;
-  margin-bottom: 16px;
+  border: 1.5px solid #d9b571;
+  box-shadow: 0 5px 14px rgba(124, 24, 32, 0.28), inset 0 0 0 2px rgba(248, 227, 180, 0.25);
+}
+
+.elder-sub-kicker {
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: #7c1820;
 }
 
 .elder-hero-photo {
+  position: relative;
   border-radius: 14px;
   overflow: hidden;
-  border: 3px solid #dec18c;
-  margin-bottom: 16px;
+  border: 1.5px solid #d4af6a;
+  box-shadow: 0 12px 28px rgba(74, 36, 22, 0.16);
+  margin-bottom: 20px;
+  background: #5b060b;
 }
 
 .elder-hero-photo img {
   width: 100%;
-  max-height: 360px;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: center 20%;
+  object-position: center 16%;
   display: block;
 }
 
-.elder-names {
-  margin: 0 0 10px;
-  font-size: 32px;
-  font-weight: 900;
-  color: #9b1c1c;
+.elder-hero-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 26px 12px 10px;
+  background: linear-gradient(180deg, transparent 0%, rgba(42, 8, 12, 0.72) 100%);
+  color: #f7e6c4;
+  font-family: Georgia, serif;
+  font-size: 11px;
   letter-spacing: 3px;
-}
-
-.elder-invite-words {
-  margin: 0 0 18px;
-  font-size: 18px;
-  line-height: 1.85;
-  color: #3b2d28;
   font-weight: 600;
 }
 
-.elder-date-card {
-  background: #fff5f5;
-  border: 2px solid #f0b8b8;
-  border-radius: 14px;
-  padding: 16px 12px;
+.elder-names {
+  margin: 0 0 14px;
+  font-family: "Songti SC", "STSong", "Noto Serif SC", "SimSun", Georgia, serif;
+  font-size: 32px;
+  font-weight: 800;
+  color: #7c1820;
+  letter-spacing: 5px;
+}
+
+.elder-amp {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  color: #b88b44;
+  font-size: 26px;
+  letter-spacing: 0;
+  margin: 0 2px;
+}
+
+.elder-letter-box {
+  background: rgba(255, 255, 255, 0.65);
+  border-top: 1px solid rgba(196, 156, 92, 0.4);
+  border-bottom: 1px solid rgba(196, 156, 92, 0.4);
+  padding: 14px 12px;
   margin-bottom: 22px;
 }
 
-.elder-date-solar {
-  font-size: 28px;
-  font-weight: 900;
-  color: #9b1c1c;
-  margin-bottom: 6px;
+.elder-invite-words {
+  margin: 0;
+  font-family: "Songti SC", "PingFang SC", "Microsoft YaHei", serif;
+  font-size: 16.5px;
+  line-height: 1.9;
+  color: #3f2f29;
+  font-weight: 600;
 }
 
-.elder-date-lunar {
-  font-size: 20px;
+.elder-invite-words strong {
+  color: #8b1c24;
+}
+
+/* 仪式感高定日历卡片 */
+.elder-date-card {
+  background: #ffffff;
+  border: 1.5px solid #dec18c;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 26px;
+  box-shadow: 0 8px 22px rgba(92, 54, 24, 0.08);
+  padding-bottom: 16px;
+}
+
+.elder-cal-ribbon {
+  background: linear-gradient(135deg, #8b1c24 0%, #631017 100%);
+  color: #f8e5be;
+  font-family: Georgia, "Songti SC", serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  padding: 9px 12px;
+}
+
+.elder-cal-body {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 14px 12px;
+}
+
+.elder-cal-side {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 8px 4px;
+  border-top: 1px solid rgba(200, 155, 84, 0.45);
+  border-bottom: 1px solid rgba(200, 155, 84, 0.45);
+}
+
+.elder-cal-side span {
+  font-size: 17px;
   font-weight: 800;
-  color: #7c2d12;
-  margin-bottom: 10px;
+  color: #5c3a1e;
+}
+
+.elder-cal-side small {
+  font-family: Georgia, serif;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #a68249;
+}
+
+.elder-cal-day {
+  font-family: Georgia, "Songti SC", serif;
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1;
+  color: #8b1c24;
+  padding: 0 12px;
 }
 
 .elder-countdown {
   display: inline-block;
-  background: #9b1c1c;
-  color: #fffbeb;
-  font-size: 16px;
+  background: #fdf4e3;
+  border: 1px solid #d9b571;
+  color: #8b1c24;
+  font-size: 14.5px;
   font-weight: 700;
-  padding: 6px 16px;
+  padding: 6px 18px;
   border-radius: 999px;
 }
 
+/* 优雅双语章节标题 */
 .elder-sec-title {
-  margin: 22px 0 12px;
-  font-size: 21px;
-  font-weight: 900;
-  color: #9b1c1c;
-  letter-spacing: 2px;
+  margin: 26px 0 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
 }
 
+.elder-sec-title span {
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 21px;
+  font-weight: 800;
+  color: #7c1820;
+  letter-spacing: 3px;
+}
+
+.elder-sec-title small {
+  font-family: Georgia, serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: #b0884a;
+}
+
+/* 精致垂直金线时间轴 */
 .elder-schedule {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  position: relative;
+  display: flex;
+  flex-direction: column;
   gap: 10px;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
+  text-align: left;
+  padding-left: 16px;
+}
+
+.elder-schedule::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 18px;
+  bottom: 18px;
+  width: 1.5px;
+  background: linear-gradient(180deg, #d9b571, #9a1b24, #d9b571);
+  opacity: 0.65;
 }
 
 .elder-step {
+  position: relative;
   background: #ffffff;
-  border: 2px solid #e7d1aa;
+  border: 1px solid #e6d3b1;
   border-radius: 12px;
-  padding: 12px 10px;
+  padding: 12px 14px;
   display: flex;
-  flex-direction: column;
-  gap: 4px;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 4px 12px rgba(92, 54, 24, 0.05);
+}
+
+.elder-step-dot {
+  position: absolute;
+  left: -15px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #8b1c24;
+  border: 2px solid #f7e6c4;
+  box-shadow: 0 0 0 1.5px #c89b54;
 }
 
 .elder-time {
+  font-family: Georgia, serif;
   font-size: 22px;
-  font-weight: 900;
-  color: #b91c1c;
+  font-weight: 800;
+  color: #8b1c24;
+  min-width: 64px;
+}
+
+.elder-step-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
 }
 
 .elder-evt {
   font-size: 17px;
-  font-weight: 700;
-  color: #292524;
+  font-weight: 800;
+  color: #2b1f1c;
+}
+
+.elder-evt-sub {
+  font-size: 13px;
+  color: #8a7568;
+  font-weight: 500;
 }
 
 .elder-seat-tip {
-  background: #fffbeb;
-  border: 1.5px dashed #d97706;
+  background: #fdf6e7;
+  border: 1px solid #e0c38d;
   border-radius: 10px;
   padding: 10px 12px;
-  font-size: 16px;
+  font-size: 14.5px;
   font-weight: 700;
-  color: #92400e;
+  color: #7c4a15;
   line-height: 1.6;
 }
 
 .elder-venue-card {
   background: #ffffff;
-  border: 2px solid #dec18c;
-  border-radius: 14px;
-  padding: 18px 14px;
+  border: 1.5px solid #dec18c;
+  border-radius: 16px;
+  padding: 20px 15px 16px;
+  box-shadow: 0 8px 22px rgba(92, 54, 24, 0.06);
+}
+
+.elder-venue-badge {
+  display: inline-block;
+  font-family: Georgia, serif;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  color: #a1783c;
+  border: 1px solid rgba(196, 156, 92, 0.55);
+  border-radius: 999px;
+  padding: 3px 12px;
+  margin-bottom: 10px;
 }
 
 .elder-venue-name {
-  font-size: 24px;
-  font-weight: 900;
-  color: #9b1c1c;
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 23px;
+  font-weight: 800;
+  color: #7c1820;
   margin-bottom: 4px;
 }
 
 .elder-venue-hall {
-  font-size: 21px;
+  font-size: 19px;
   font-weight: 800;
-  color: #b45309;
+  color: #9e6b24;
   margin-bottom: 10px;
 }
 
 .elder-venue-addr {
-  font-size: 17px;
+  font-size: 15.5px;
   font-weight: 600;
-  color: #44403c;
-  line-height: 1.6;
-  margin-bottom: 14px;
+  color: #574942;
+  line-height: 1.65;
+  margin-bottom: 16px;
 }
 
 .elder-big-btn {
   width: 100%;
   border: none;
   border-radius: 12px;
-  padding: 15px 16px;
-  font-size: 18px;
+  padding: 14px 14px;
+  font-size: 16.5px;
   font-weight: 800;
+  letter-spacing: 0.4px;
   cursor: pointer;
+  transition: transform 0.12s, filter 0.15s;
+}
+
+.elder-big-btn:active {
+  transform: scale(0.985);
 }
 
 .elder-nav-grid {
@@ -1867,90 +2082,116 @@ body {
 }
 
 .elder-big-btn.primary {
-  background: linear-gradient(135deg, #dc2626, #991b1b);
-  color: #fffbeb;
-  box-shadow: 0 6px 16px rgba(185, 28, 28, 0.35);
+  background: linear-gradient(135deg, #8b1c24 0%, #641118 100%);
+  border: 1px solid #d9b571;
+  color: #fdf5e4;
+  box-shadow: 0 6px 16px rgba(100, 17, 24, 0.28);
 }
 
 .elder-big-btn.baidu {
-  background: linear-gradient(135deg, #2563eb, #1d4ed8);
-  color: #ffffff;
-  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.32);
+  background: linear-gradient(135deg, #27374d 0%, #182232 100%);
+  border: 1px solid rgba(217, 181, 113, 0.65);
+  color: #f8f1e3;
+  box-shadow: 0 6px 16px rgba(24, 34, 50, 0.25);
 }
 
 .action-btn.baidu-sm {
-  background: #2563eb;
-  color: #fff;
+  background: linear-gradient(135deg, #27374d 0%, #182232 100%);
+  color: #f8f1e3;
+  border: 1px solid rgba(217, 181, 113, 0.55);
 }
 
 .elder-big-btn.secondary {
-  background: #f5e6cc;
+  background: #fbf3e4;
   color: #5c3a1e;
-  border: 1.5px solid #d6b278;
+  border: 1px solid #d9b982;
 }
 
 .elder-big-btn.game-cta {
-  background: linear-gradient(135deg, #4f46e5, #3730a3);
-  color: #fff;
+  background: linear-gradient(135deg, #25293a 0%, #141722 100%);
+  border: 1px solid #d9b571;
+  color: #f6dfad;
+  box-shadow: 0 8px 20px rgba(20, 23, 34, 0.25);
 }
 
 .elder-gallery {
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  margin-bottom: 18px;
+  gap: 16px;
+  margin-bottom: 22px;
 }
 
 .elder-photo-item {
   margin: 0;
-  background: #fff;
-  border: 2px solid #e7d1aa;
+  background: #ffffff;
+  border: 1px solid #e3cfa9;
   border-radius: 14px;
+  padding: 8px 8px 0;
   overflow: hidden;
+  box-shadow: 0 8px 20px rgba(74, 42, 22, 0.08);
 }
 
 .elder-photo-item img {
   width: 100%;
-  max-height: 360px;
+  max-height: 390px;
   object-fit: cover;
+  border-radius: 9px;
   display: block;
 }
 
 .elder-photo-item figcaption {
-  padding: 10px 12px;
-  font-size: 16px;
+  padding: 11px 8px 12px;
+  font-family: "Songti SC", "PingFang SC", serif;
+  font-size: 15.5px;
   font-weight: 700;
-  color: #57534e;
+  color: #574942;
+}
+
+.elder-photo-item figcaption em {
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: #b88b44;
+  margin-right: 6px;
 }
 
 .elder-actions {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  margin-bottom: 18px;
+  margin-bottom: 22px;
+}
+
+.elder-closing-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
 }
 
 .elder-closing {
   margin: 0;
-  font-size: 17px;
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 15.5px;
   font-weight: 800;
   letter-spacing: 3px;
-  color: #9b1c1c;
+  color: #8b1c24;
+  white-space: nowrap;
 }
 
 /* 超大字号增强模式（适合视力偏弱的爷爷奶奶） */
 .elder-view.elder-xl .elder-names { font-size: 36px; }
-.elder-view.elder-xl .elder-invite-words { font-size: 21px; }
-.elder-view.elder-xl .elder-date-solar { font-size: 32px; }
-.elder-view.elder-xl .elder-date-lunar { font-size: 23px; }
+.elder-view.elder-xl .elder-invite-words { font-size: 20px; }
+.elder-view.elder-xl .elder-cal-day { font-size: 58px; }
+.elder-view.elder-xl .elder-cal-side span { font-size: 20px; }
 .elder-view.elder-xl .elder-time { font-size: 25px; }
 .elder-view.elder-xl .elder-evt { font-size: 20px; }
-.elder-view.elder-xl .elder-seat-tip { font-size: 19px; }
-.elder-view.elder-xl .elder-venue-name { font-size: 27px; }
-.elder-view.elder-xl .elder-venue-hall { font-size: 24px; }
-.elder-view.elder-xl .elder-venue-addr { font-size: 20px; }
-.elder-view.elder-xl .elder-big-btn { font-size: 20px; padding: 17px 16px; }
-.elder-view.elder-xl .elder-photo-item figcaption { font-size: 19px; }
+.elder-view.elder-xl .elder-evt-sub { font-size: 15.5px; }
+.elder-view.elder-xl .elder-seat-tip { font-size: 18px; }
+.elder-view.elder-xl .elder-venue-name { font-size: 26px; }
+.elder-view.elder-xl .elder-venue-hall { font-size: 23px; }
+.elder-view.elder-xl .elder-venue-addr { font-size: 19px; }
+.elder-view.elder-xl .elder-big-btn { font-size: 19.5px; padding: 16px 14px; }
+.elder-view.elder-xl .elder-photo-item figcaption { font-size: 18.5px; }
 
 @media (max-width: 460px) {
   .gba-shell {

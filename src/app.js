@@ -141,106 +141,125 @@
     const H = posterCanvas.height;
 
     const paint = (heroImg) => {
-      // 1. 丝绒深酒红渐变背景
+      // 1. 纯净高定宣纸底色（去掉外圈红边，整体更轻盈大气、像精品实体请柬）
       const bgGrad = c.createLinearGradient(0, 0, 0, H);
-      bgGrad.addColorStop(0, "#5c0c14");
-      bgGrad.addColorStop(0.5, "#78121d");
-      bgGrad.addColorStop(1, "#45080f");
+      bgGrad.addColorStop(0, "#fffdf9");
+      bgGrad.addColorStop(0.6, "#fdf8ee");
+      bgGrad.addColorStop(1, "#f8efe0");
       c.fillStyle = bgGrad;
       c.fillRect(0, 0, W, H);
 
-      // 2. 内层温润宣纸金边卡片
-      drawRoundedRect(c, 32, 32, W - 64, H - 64, 28);
-      c.fillStyle = "#fdf9f0";
-      c.fill();
-      c.lineWidth = 3;
-      c.strokeStyle = "#d4af6a";
+      // 极细香槟金内框线（20px 留白，精致克制不抢戏）
+      drawRoundedRect(c, 20, 20, W - 40, H - 40, 14);
+      c.lineWidth = 1.2;
+      c.strokeStyle = "rgba(196, 156, 92, 0.52)";
       c.stroke();
 
-      drawRoundedRect(c, 48, 48, W - 96, H - 96, 20);
-      c.lineWidth = 1.5;
-      c.strokeStyle = "rgba(196, 156, 92, 0.55)";
-      c.stroke();
-
-      // 3. 顶部英文与中文烫金眉标
+      // 2. 顶部极简烫金眉标
       c.fillStyle = "#9e7538";
-      c.font = "bold 20px Georgia, 'Songti SC', serif";
+      c.font = "bold 17px Georgia, 'Songti SC', serif";
       c.textAlign = "center";
-      c.fillText("WEDDING INVITATION  ·  诚挚邀请", W / 2, 98);
+      c.fillText("W E D D I N G   I N V I T A T I O N   ·   诚 挚 邀 请", W / 2, 58);
 
-      // 4. 红底婚纱大片画框（完整展示新人笑脸与纯白大裙摆）
-      const px = 76;
-      const py = 122;
-      const pw = W - 152;
-      const ph = 540;
+      // 3. 杂志级超大主视觉人物画框（铺满 63% 画面高度，cover 裁切无黑边）
+      const px = 42;
+      const py = 76;
+      const pw = W - 84;
+      const ph = 752;
       c.save();
-      drawRoundedRect(c, px, py, pw, ph, 18);
+      drawRoundedRect(c, px, py, pw, ph, 14);
       c.fillStyle = "#5b060b";
       c.fill();
       c.clip();
       if (heroImg && heroImg.naturalWidth > 0) {
-        const scale = Math.min(pw / heroImg.naturalWidth, ph / heroImg.naturalHeight);
+        const scale = Math.max(pw / heroImg.naturalWidth, ph / heroImg.naturalHeight);
         const dw = heroImg.naturalWidth * scale;
         const dh = heroImg.naturalHeight * scale;
-        c.drawImage(heroImg, px + (pw - dw) / 2, py + (ph - dh) / 2, dw, dh);
+        const dx = px + (pw - dw) / 2;
+        const dy = py + (ph - dh) * 0.16;
+        c.drawImage(heroImg, dx, dy, dw, dh);
       }
+      // 底部轻柔暖米渐变过渡，让画框更有刊物大片质感
+      const fadeGrad = c.createLinearGradient(0, py + ph - 64, 0, py + ph);
+      fadeGrad.addColorStop(0, "rgba(253, 248, 238, 0)");
+      fadeGrad.addColorStop(1, "rgba(253, 248, 238, 0.22)");
+      c.fillStyle = fadeGrad;
+      c.fillRect(px, py + ph - 64, pw, 64);
       c.restore();
-      drawRoundedRect(c, px, py, pw, ph, 18);
-      c.lineWidth = 2.5;
-      c.strokeStyle = "#d4af6a";
+
+      drawRoundedRect(c, px, py, pw, ph, 14);
+      c.lineWidth = 1.5;
+      c.strokeStyle = "rgba(204, 166, 102, 0.78)";
       c.stroke();
 
-      // 5. 新人姓名与婚礼吉日
+      // 4. 高定刊物排版：新人姓名、吉日与宴会厅
+      c.textAlign = "center";
       c.fillStyle = "#7c1820";
       c.font = "bold 52px 'Songti SC', 'STSong', 'SimSun', Georgia, serif";
-      c.fillText(`${cfg.groomName}  &  ${cfg.brideName}`, W / 2, 730);
+      c.fillText(`${cfg.groomName}   &   ${cfg.brideName}`, W / 2, 892);
 
-      // 金色分隔线
-      c.strokeStyle = "rgba(196, 156, 92, 0.7)";
-      c.lineWidth = 1.5;
+      // 精致金线菱形分隔符
+      c.strokeStyle = "rgba(196, 156, 92, 0.65)";
+      c.lineWidth = 1.2;
       c.beginPath();
-      c.moveTo(120, 758);
-      c.lineTo(W - 120, 758);
+      c.moveTo(118, 916);
+      c.lineTo(W / 2 - 22, 916);
+      c.moveTo(W / 2 + 22, 916);
+      c.lineTo(W - 118, 916);
       c.stroke();
+      c.fillStyle = "#c89b54";
+      c.font = "16px Georgia, serif";
+      c.fillText("✦", W / 2, 922);
 
       c.fillStyle = "#8f6528";
-      c.font = "bold 28px Georgia, 'Microsoft YaHei', sans-serif";
-      c.fillText("2028 年 5 月 20 日  ·  农历四月廿六（星期二）", W / 2, 804);
+      c.font = "bold 25px Georgia, 'Microsoft YaHei', sans-serif";
+      c.fillText("2028 · 05 · 20   |   农历四月廿六 · 星期六", W / 2, 958);
 
-      c.fillStyle = "#4a352c";
-      c.font = "bold 24px 'Microsoft YaHei', 'PingFang SC', sans-serif";
-      c.fillText(`${cfg.wedding.restaurant} · ${cfg.wedding.hall}`, W / 2, 846);
+      c.fillStyle = "#3f2e26";
+      c.font = "bold 22px 'Microsoft YaHei', 'PingFang SC', sans-serif";
+      c.fillText(`${cfg.wedding.restaurant} · ${cfg.wedding.hall}`, W / 2, 994);
 
-      c.fillStyle = "#78716c";
-      c.font = "20px 'Microsoft YaHei', 'PingFang SC', sans-serif";
-      c.fillText("10:00 迎宾  |  10:30 合影  |  11:30 仪式  |  12:00 开席搂席", W / 2, 886);
+      c.fillStyle = "#857367";
+      c.font = "17px 'Microsoft YaHei', 'PingFang SC', sans-serif";
+      c.fillText("10:00 迎宾  ·  10:30 合影  ·  11:30 仪式  ·  12:00 开席", W / 2, 1026);
 
-      // 6. 底部专属囍字二维码卡片区
-      drawRoundedRect(c, 76, 918, W - 152, 232, 18);
-      c.fillStyle = "#ffffff";
+      // 5. 底部精致紧凑型二维码条（克制优雅，绝不喧宾夺主）
+      const fx = 42;
+      const fy = 1052;
+      const fw = W - 84;
+      const fh = 122;
+      drawRoundedRect(c, fx, fy, fw, fh, 12);
+      c.fillStyle = "rgba(255, 255, 255, 0.9)";
       c.fill();
-      c.lineWidth = 1.5;
-      c.strokeStyle = "#e5d3b3";
+      c.lineWidth = 1;
+      c.strokeStyle = "rgba(204, 166, 102, 0.45)";
       c.stroke();
 
-      // 左侧高清囍字二维码
-      c.drawImage(qrCanvas, 102, 938, 192, 192);
-
-      // 右侧温馨扫码引导文案
+      // 左侧简洁扫码引导文案
       c.textAlign = "left";
-      c.fillStyle = "#9b1c1c";
-      c.font = "bold 28px 'Microsoft YaHei', 'PingFang SC', sans-serif";
-      c.fillText("长按识别二维码", 322, 992);
+      c.fillStyle = "#8b1c24";
+      c.font = "bold 22px 'Songti SC', 'Microsoft YaHei', serif";
+      c.fillText("长按识别二维码 · 开启电子请柬", fx + 24, fy + 44);
 
-      c.fillStyle = "#44403c";
-      c.font = "21px 'Microsoft YaHei', 'PingFang SC', sans-serif";
-      c.fillText("• 长辈关怀大字电子请帖", 322, 1034);
-      c.fillText("• 6 关宝可梦像素爱情冒险", 322, 1068);
-      c.fillText("• 地图导航 & 亲友祝福墙", 322, 1102);
+      c.fillStyle = "#5c4d44";
+      c.font = "16px 'Microsoft YaHei', 'PingFang SC', sans-serif";
+      c.fillText("长辈大字版 · 6 关像素爱情冒险 · 地图导航与祝福墙", fx + 24, fy + 76);
 
-      c.fillStyle = "#a8834a";
-      c.font = "bold 17px monospace";
-      c.fillText("your-wedding-site.example.com", 322, 1134);
+      c.fillStyle = "#b0884a";
+      c.font = "bold 14px monospace";
+      c.fillText("your-wedding-site.example.com", fx + 24, fy + 102);
+
+      // 右侧小巧高清囍字二维码（96×96，扫码清晰且比例协调）
+      const qrSize = 96;
+      const qx = fx + fw - qrSize - 16;
+      const qy = fy + (fh - qrSize) / 2;
+      drawRoundedRect(c, qx - 4, qy - 4, qrSize + 8, qrSize + 8, 8);
+      c.fillStyle = "#fffdf8";
+      c.fill();
+      c.lineWidth = 1;
+      c.strokeStyle = "#e2cba4";
+      c.stroke();
+      c.drawImage(qrCanvas, qx, qy, qrSize, qrSize);
       c.textAlign = "center";
 
       if (posterPreviewImg) {
@@ -251,7 +270,7 @@
     const img = new Image();
     img.onload = () => paint(img);
     img.onerror = () => paint(null);
-    img.src = "./assets/photos/cover_red_velvet.jpg?v=1";
+    img.src = "./assets/photos/demo_cover.jpg";
   }
 
   function switchShareTab(mode) {
@@ -381,7 +400,7 @@
   document.getElementById("btnWatchFujiVideo")?.addEventListener("click", () => openFujiVideo());
   document.getElementById("closeVideo")?.addEventListener("click", closeFujiVideo);
   document.getElementById("btnCloseVideo")?.addEventListener("click", closeFujiVideo);
-  document.getElementById("btnElderAllPhotos")?.addEventListener("click", () => openPhoto({ category: "all", title: "全部 31 张婚纱与爱情珍藏", startIndex: 4 }));
+  document.getElementById("btnElderAllPhotos")?.addEventListener("click", () => openPhoto({ category: "all", title: "全部 6 张示例婚纱与爱情珍藏", startIndex: 4 }));
   document.getElementById("btnElderBlessing")?.addEventListener("click", openBlessings);
   document.getElementById("btnElderQr")?.addEventListener("click", openQr);
 
