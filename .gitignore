@@ -1,0 +1,20 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Node & Logs
+node_modules/
+*.log
+npm-debug.log*
+
+# Private / Local Runtime Data
+server/data/
+*.zip
+*.bat
+
+# Optional: Uncomment below if you don't want to commit personal media to a public repo
+# assets/audio/*.mp3
+# assets/video/*.mp4

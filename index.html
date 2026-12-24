@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>林小满 ♥ 苏晴 · 婚礼像素冒险 2028.05.20</title>
+  <link rel="stylesheet" href="./styles.css?v=20261224" />
+</head>
+<body>
+  <!-- 开屏双模式分流页：高级杂志感烫金丝绒婚礼邀请封面 -->
+  <section id="modeGate" class="mode-gate" aria-label="选择浏览模式">
+    <div class="mode-gate-card">
+      <div class="mode-gate-inner">
+        <!-- 四角极细中式回纹烫金角饰 -->
+        <span class="gold-corner tl" aria-hidden="true"></span>
+        <span class="gold-corner tr" aria-hidden="true"></span>
+        <span class="gold-corner bl" aria-hidden="true"></span>
+        <span class="gold-corner br" aria-hidden="true"></span>
+
+        <div class="gate-kicker">WEDDING INVITATION · 诚挚邀请</div>
+
+        <div class="gate-photo-wrap">
+          <img src="./assets/photos/cover_red_velvet.jpg?v=1" alt="林小满与苏晴" />
+          <div class="gate-photo-fade" aria-hidden="true"></div>
+        </div>
+
+        <div class="gate-editorial-meta">
+          <h1 class="gate-names">林小满 <span class="gate-amp">&amp;</span> 苏晴</h1>
+          <div class="gate-divider">
+            <span></span><em>2028 · 05 · 20</em><span></span>
+          </div>
+          <p class="gate-date">农历戊申年四月廿六 · 星期六</p>
+          <p class="gate-venue">星海市 · 星空礼宴艺术中心 · 一楼银杏厅</p>
+        </div>
+
+        <div class="gate-choices">
+          <button id="btnPickElder" class="gate-choice-btn elder-choice">
+            <span class="choice-svg-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 20 18H4a1.5 1.5 0 0 1-1.5-1.5v-9A1.5 1.5 0 0 1 4 6z"/><path d="m21 7.5-9 6-9-6"/></svg>
+            </span>
+            <span class="choice-text">
+              <strong>长辈关怀模式</strong>
+              <small>超大清晰字号 · 典雅婚书请帖 · 高德/百度双导航</small>
+            </span>
+            <span class="choice-arrow">→</span>
+          </button>
+
+          <button id="btnPickGame" class="gate-choice-btn game-choice">
+            <span class="choice-svg-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="M8 10v4m-2-2h4"/><circle cx="15.5" cy="11" r="0.8" fill="currentColor"/><circle cx="17.5" cy="13" r="0.8" fill="currentColor"/></svg>
+            </span>
+            <span class="choice-text">
+              <strong>趣味闯关模式</strong>
+              <small>宝可梦像素爱情冒险 · 6 关剧情彩蛋与祝福墙</small>
+            </span>
+            <span class="choice-arrow">→</span>
+          </button>
+        </div>
+        <p class="gate-footnote">进入后可随时在页面顶部一键切换模式</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专属全屏长辈关怀模式：高对比宣纸大字中式电子请帖（参考甜囍手册与传统婚书设计） -->
+  <section id="elderView" class="elder-view" aria-label="长辈关怀电子请帖">
+    <div class="elder-sticky-bar">
+      <button id="btnElderFontToggle" class="elder-bar-btn">🔍 超大字：关</button>
+      <button id="btnElderMute" class="elder-bar-btn">🔊 音乐：开</button>
+      <button id="btnSwitchToGame" class="elder-bar-btn switch-game">🎮 玩闯关版</button>
+    </div>
+
+    <article class="elder-sheet">
+      <div class="elder-border-frame">
+        <div class="elder-top-ornament">囍 · 结 婚 请 柬 · 囍</div>
+        <div class="elder-hero-photo">
+          <img src="./assets/photos/cover_red_velvet.jpg?v=1" alt="林小满与苏晴红底婚纱照" />
+        </div>
+
+        <h2 class="elder-names">林小满 ♥ 苏晴</h2>
+        <p class="elder-invite-words">
+          佳偶天成，永结同心。<br />
+          谨定于 <strong>2028年5月20日（农历四月廿六）</strong> 举行婚礼庆典，敬备喜宴，诚挚恭候各位长辈、亲朋好友拨冗光临！
+        </p>
+
+        <div class="elder-date-card">
+          <div class="elder-date-solar">2028 年 5 月 20 日</div>
+          <div class="elder-date-lunar">农历丁未年 · 良辰吉日 · 星期二</div>
+          <div id="elderCountdown" class="elder-countdown">距离婚礼还有计算中...</div>
+        </div>
+
+        <h3 class="elder-sec-title">✦ 婚礼当天流程 ✦</h3>
+        <div class="elder-schedule">
+          <div class="elder-step"><span class="elder-time">10:00</span><span class="elder-evt">婚礼迎宾签到</span></div>
+          <div class="elder-step"><span class="elder-time">10:30</span><span class="elder-evt">亲友团婚礼合影</span></div>
+          <div class="elder-step"><span class="elder-time">11:30</span><span class="elder-evt">盛大婚礼仪式</span></div>
+          <div class="elder-step"><span class="elder-time">12:00</span><span class="elder-evt">准时开席搂席</span></div>
+        </div>
+        <div class="elder-seat-tip">✨ 温馨提示：现场无固定桌号，抵达「一楼 · 银杏厅」即可自由入席就座</div>
+
+        <h3 class="elder-sec-title">✦ 喜宴地点与导航 ✦</h3>
+        <div class="elder-venue-card">
+          <div class="elder-venue-name">星空礼宴艺术中心</div>
+          <div class="elder-venue-hall">一楼 · 银杏厅</div>
+          <div class="elder-venue-addr">📍 四川省绵阳市星海市滨海大道88号 星空礼宴艺术中心</div>
+          <div class="elder-nav-grid">
+            <button id="btnElderNav" class="elder-big-btn primary">🗺 高德地图导航</button>
+            <button id="btnElderBaiduNav" class="elder-big-btn baidu">🧭 百度地图导航</button>
+          </div>
+        </div>
+
+        <h3 class="elder-sec-title">✦ 新人精选婚纱美照 ✦</h3>
+        <div class="elder-gallery">
+          <figure class="elder-photo-item">
+            <img src="./assets/photos/wedding_bamboo.jpg" alt="中式竹林婚纱照" loading="lazy" />
+            <figcaption>翠竹清风 · 温润典雅中式浪漫</figcaption>
+          </figure>
+          <figure class="elder-photo-item">
+            <img src="./assets/photos/wedding_red_1.jpg" alt="炽热红纱婚纱照" loading="lazy" />
+            <figcaption>喜庆红纱 · 佳偶天成百年好合</figcaption>
+          </figure>
+          <figure class="elder-photo-item">
+            <img src="./assets/photos/engagement_red.jpg" alt="订婚宴合影" loading="lazy" />
+            <figcaption>订婚之喜 · 幸福启程</figcaption>
+          </figure>
+          <figure class="elder-photo-item">
+            <img src="./assets/photos/wedding_white_suit.jpg" alt="纯白婚纱照" loading="lazy" />
+            <figcaption>手捧繁花 · 执子之手与子偕老</figcaption>
+          </figure>
+        </div>
+
+        <div class="elder-actions">
+          <button id="btnElderVideo" class="elder-big-btn primary">🎬 观看日本富士山求婚实拍视频</button>
+          <button id="btnElderAllPhotos" class="elder-big-btn secondary">📷 查看全部 31 张精美合照</button>
+          <button id="btnElderBlessing" class="elder-big-btn secondary">💬 给新人写一句祝福</button>
+          <button id="btnElderQr" class="elder-big-btn secondary">🖼️ 生成邀请海报 / 二维码转发亲友</button>
+          <button id="btnElderTryGame" class="elder-big-btn game-cta">🎮 试试看年轻人最爱的像素闯关版</button>
+        </div>
+
+        <p class="elder-closing">喜面之邀 · 恕不另电 · 恭盼驾临</p>
+      </div>
+    </article>
+
+    <footer class="icp-footer elder-icp">
+      <a href="https://github.com/burgermoody/pokemon-gba-wedding-invitation" target="_blank" rel="noopener noreferrer">Pokemon-GBA-Wedding-Invitation · MIT License</a>
+      <span class="icp-sep" aria-hidden="true">|</span>
+      <a class="mps-link" href="https://beian.mps.gov.cn/#/query/webSearch?code=" target="_blank" rel="noreferrer noopener">
+        <svg class="mps-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 5v6c0 5.25 3.4 10.15 8 11.5 4.6-1.35 8-6.25 8-11.5V5l-8-3z" fill="#1d4ed8" stroke="#facc15" stroke-width="1.5"/><circle cx="12" cy="11" r="3" fill="#facc15"/></svg>
+        <span></span>
+      </a>
+    </footer>
+  </section>
+
+  <!-- 趣味闯关模式主容器 -->
+  <div id="gameView" class="game-view">
+  <!-- 顶部精致婚礼快捷坞：单行居中对齐 + 定制矢量图标，手机端自动 3×2 匀称网格 -->
+  <header class="top-bar">
+    <button id="btnElderMode" class="dock-btn highlight">
+      <svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/><path d="m22 8-10 6L2 8"/></svg>
+      <span>长辈关怀</span>
+    </button>
+    <button id="btnShowPokedex" class="dock-btn">
+      <svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h6m6 0h6"/><circle cx="12" cy="12" r="3"/></svg>
+      <span>童年进化</span>
+    </button>
+    <button id="btnShowPhotos" class="dock-btn">
+      <svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+      <span>婚纱相册</span>
+    </button>
+    <button id="btnShowBlessings" class="dock-btn">
+      <svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span>祝福墙</span>
+    </button>
+    <button id="btnShowQr" class="dock-btn">
+      <svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zm4 4h3v3h-3zm-4 2h2"/></svg>
+      <span>二维码</span>
+    </button>
+    <button id="btnMute" class="dock-btn music-btn" aria-label="开关音乐">
+      <span class="music-dot" id="musicDot"></span>
+      <span id="muteLabel">音乐开</span>
+    </button>
+  </header>
+
+  <!-- GBA 典藏婚礼限定版掌机机身 -->
+  <main class="gba-shell">
+    <!-- 顶部 L / R 肩键装饰 -->
+    <div class="shoulder-row" aria-hidden="true">
+      <span class="shoulder-btn">L</span>
+      <span class="shell-edition-tag">✦ WEDDING COLLECTOR EDITION · 2028.05.20 ✦</span>
+      <span class="shoulder-btn">R</span>
+    </div>
+
+    <section class="screen-bezel">
+      <div class="bezel-header">
+        <span class="power-led"><span class="power-dot"></span>POWER</span>
+        <span class="bezel-model">GAME BOY ADVANCE · LXM ♥ SQ</span>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" width="240" height="160"></canvas>
+        <div id="hdLocationBanner" class="hd-location-banner" aria-hidden="true"></div>
+        <div id="hdDialogueBox" class="hd-dialogue-box" aria-hidden="true">
+          <div id="hdDialogueText" class="hd-dialogue-text"></div>
+          <span id="hdDialogueArrow" class="hd-dialogue-arrow">▼</span>
+        </div>
+        <div class="screen-glass-glare" aria-hidden="true"></div>
+      </div>
+
+      <div class="bezel-footer">
+        <span class="gba-brand">POKÉ-WEDDING</span>
+        <span id="objectiveTip" class="objective-tip">按 A 键或点击屏幕开始冒险</span>
+      </div>
+    </section>
+
+    <!-- 快捷选关条（完整 6 关爱情编年史） -->
+    <nav class="chapter-bar" aria-label="关卡切换">
+      <button class="ch-chip active" data-scene="title">封面</button>
+      <button class="ch-chip" data-scene="ch1">① 校园梦话</button>
+      <button class="ch-chip" data-scene="chUni">② 朝暮相伴</button>
+      <button class="ch-chip" data-scene="ch2">③ 山海足迹</button>
+      <button class="ch-chip" data-scene="ch3">④ 富士山约</button>
+      <button class="ch-chip" data-scene="chEng">⑤ 良缘初定</button>
+      <button class="ch-chip" data-scene="ch4">⑥ 银杏大婚</button>
+    </nav>
+
+    <!-- 实体质感掌机操控区：一体十字键 + SELECT/START + 立体 A/B 键 + 扬声器孔 -->
+    <section class="controls-row">
+      <div class="dpad-well">
+        <div class="dpad" aria-label="方向键">
+          <div class="dpad-empty"></div>
+          <button class="dpad-btn dpad-up" data-dir="up" aria-label="上"><span class="dpad-arrow">▲</span></button>
+          <div class="dpad-empty"></div>
+          <button class="dpad-btn dpad-left" data-dir="left" aria-label="左"><span class="dpad-arrow">◀</span></button>
+          <div class="dpad-center"><span class="dpad-pivot"></span></div>
+          <button class="dpad-btn dpad-right" data-dir="right" aria-label="右"><span class="dpad-arrow">▶</span></button>
+          <div class="dpad-empty"></div>
+          <button class="dpad-btn dpad-down" data-dir="down" aria-label="下"><span class="dpad-arrow">▼</span></button>
+          <div class="dpad-empty"></div>
+        </div>
+      </div>
+
+      <div class="center-console-pills">
+        <div class="pill-pair">
+          <button id="btnSelect" class="rubber-pill" title="打开婚书请柬版"></button>
+          <span class="rubber-label">SELECT</span>
+        </div>
+        <div class="pill-pair">
+          <button id="btnStart" class="rubber-pill" title="打开婚纱相册"></button>
+          <span class="rubber-label">START</span>
+        </div>
+      </div>
+
+      <div class="ab-section">
+        <div class="ab-cradle">
+          <div class="ab-unit unit-b">
+            <button id="btnB" class="ab-btn btn-b" aria-label="B键">B</button>
+            <span class="ab-sub">冲刺/爱心</span>
+          </div>
+          <div class="ab-unit unit-a">
+            <button id="btnA" class="ab-btn btn-a" aria-label="A键">A</button>
+            <span class="ab-sub">互动/确认</span>
+          </div>
+        </div>
+        <div class="speaker-grille" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <p class="hint-text">点画面/十字键移动 · A 键互动 · 按住 B 键风速鞋冲刺 / 短按撒爱心或关弹窗</p>
+  </main>
+
+  <footer class="icp-footer">
+    <a href="https://github.com/burgermoody/pokemon-gba-wedding-invitation" target="_blank" rel="noopener noreferrer">Pokemon-GBA-Wedding-Invitation · MIT License</a>
+    <span class="icp-sep" aria-hidden="true">|</span>
+    <a class="mps-link" href="https://beian.mps.gov.cn/#/query/webSearch?code=" target="_blank" rel="noreferrer noopener">
+      <svg class="mps-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 5v6c0 5.25 3.4 10.15 8 11.5 4.6-1.35 8-6.25 8-11.5V5l-8-3z" fill="#1d4ed8" stroke="#facc15" stroke-width="1.5"/><circle cx="12" cy="11" r="3" fill="#facc15"/></svg>
+      <span></span>
+    </a>
+  </footer>
+  </div>
+
+  <!-- 典雅请柬版弹窗（带囍字婚纱照 + 完整 4 段流程 + 导航） -->
+  <div id="inviteModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="invite-card">
+      <button class="close-x" id="closeInvite" aria-label="关闭">&times;</button>
+      <div class="invite-inner-border">
+        <div class="invite-badge" id="invGreeting">诚挚邀请</div>
+        <img class="invite-cover-photo" src="./assets/photos/cover_red_velvet.jpg?v=1" alt="林小满与苏晴婚纱照" />
+        <h2 class="invite-names" id="invNames">林小满 ♥ 苏晴</h2>
+        <div class="invite-date-big" id="invDate">2028年5月20日</div>
+        <div class="invite-lunar" id="invLunar">农历四月廿六 · 星期六</div>
+        <div class="countdown-box" id="invCountdown">距离婚礼还有计算中...</div>
+
+        <p class="invite-poem" id="invPoem"></p>
+
+        <div class="schedule-grid" id="invSchedule"></div>
+
+        <div class="venue-box">
+          <div class="venue-row"><strong>🏛 酒店：</strong><span id="invRestaurant"></span></div>
+          <div class="venue-row"><strong>✨ 会客厅：</strong><span id="invHall"></span></div>
+          <div class="venue-row"><strong>📍 地址：</strong><span id="invAddress"></span></div>
+        </div>
+
+        <p style="font-size: 12px; color: #78716c; margin: 0 0 14px;" id="invFooterNote"></p>
+
+        <div class="card-actions">
+          <button id="btnMapNav" class="action-btn primary">🗺 高德地图</button>
+          <button id="btnBaiduMapNav" class="action-btn baidu-sm">🧭 百度地图</button>
+          <button id="btnOpenVideoFromInvite" class="action-btn secondary">🎬 求婚实拍</button>
+          <button id="btnOpenBlessingsFromInvite" class="action-btn secondary">💬 写祝福</button>
+          <button id="btnOpenPhotosFromInvite" class="action-btn secondary">📷 看婚纱照</button>
+          <button id="btnOpenQrFromInvite" class="action-btn secondary">🖼️ 邀请海报</button>
+          <button id="btnBackToGame" class="action-btn secondary">🎮 返回游戏</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 第 2 关宝箱专属：恋爱旅行足迹地图弹窗 -->
+  <div id="travelMapModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="invite-card map-card-modal">
+      <button class="close-x" id="closeTravelMap" aria-label="关闭">&times;</button>
+      <div class="invite-inner-border">
+        <div class="invite-badge">山海恋爱足迹地图</div>
+        <p style="font-size: 12px; color: #64748b; margin: 2px 0 6px;">
+          按 <strong>① → ⑩</strong> 依次打卡 10 城旅行回忆，最终飞往 <strong>⑩ 日本</strong> 开启富士山求婚！
+        </p>
+        <div class="travel-map-board" id="travelMapBoard">
+          <img class="travel-map-bg" src="./assets/bg/travel_map_bg.jpg?v=1" alt="山海恋爱足迹地图" />
+          <svg class="travel-map-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <!-- 浪漫虚线足迹航线（按 ①出发地 → ⑨哈尔滨 → ⑩日本 顺次相连） -->
+            <polyline fill="none" stroke="rgba(255,255,255,0.88)" stroke-width="1.5" stroke-dasharray="2.2,1.6" points="40,66 45,53 52,56 49,72 59,79 58,50 65,47 63,38 69,23 87,47" />
+            <polyline id="travelRouteLine" fill="none" stroke="#e11d48" stroke-width="0.9" stroke-dasharray="2.2,1.6" points="40,66 45,53 52,56 49,72 59,79 58,50 65,47 63,38 69,23 87,47" />
+          </svg>
+        </div>
+
+        <div class="map-preview-box">
+          <img id="mapPreviewImg" class="map-preview-img" src="" alt="城市旅行合照" />
+          <div id="mapSubPhotos" class="subphoto-bar" style="margin-bottom: 6px;"></div>
+          <div id="mapPreviewTitle" style="font-size: 13.5px; font-weight: 800; color: #a8202b; margin-bottom: 4px;"></div>
+          <div id="mapPreviewNote" class="map-preview-note"></div>
+        </div>
+
+        <div class="card-actions">
+          <button id="btnNextTravelCity" class="action-btn primary">下一站 ▶</button>
+          <button id="btnCloseTravelMap" class="action-btn secondary">收起地图</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 精选婚纱与旅行回忆相册弹窗 -->
+  <div id="photoModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="invite-card photo-card">
+      <button class="close-x" id="closePhoto" aria-label="关闭">&times;</button>
+      <div class="invite-inner-border">
+        <div class="invite-badge">记忆珍藏馆</div>
+        <div class="photo-stage">
+          <span class="photo-tag" id="photoTag">婚纱照</span>
+          <img id="photoImg" src="" alt="回忆合照" />
+        </div>
+        <div class="photo-caption" id="photoCaption"></div>
+        <div class="photo-nav">
+          <button id="btnPrevPhoto" class="action-btn secondary">◀ 上一张</button>
+          <span class="photo-counter" id="photoCounter">1 / 14</span>
+          <button id="btnNextPhoto" class="action-btn secondary">下一张 ▶</button>
+        </div>
+        <div class="card-actions" style="margin-top: 10px;">
+          <button id="btnWatchFujiVideo" class="action-btn primary" style="display: none;">🎬 观看富士山求婚实拍视频</button>
+          <button id="btnPhotoContinue" class="action-btn primary">✨ 继续冒险</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 主角图鉴 · 宝可梦成长进化史弹窗 -->
+  <div id="pokedexModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="invite-card pokedex-card">
+      <button class="close-x" id="closePokedex" aria-label="关闭">&times;</button>
+      <div class="invite-inner-border">
+        <div class="invite-badge">宝可梦成长图鉴</div>
+        <div class="pokedex-tabs">
+          <button id="tabGroom" class="pokedex-tab active">No.001 林小满</button>
+          <button id="tabBride" class="pokedex-tab">No.002 苏晴</button>
+        </div>
+
+        <div class="evo-steps" id="evoSteps"></div>
+
+        <div class="pokedex-meta">
+          <strong id="dexTitle" style="color: #a8202b;"></strong>
+          <span id="dexType"></span>
+        </div>
+
+        <div class="photo-stage pokedex-stage" id="dexStageBox">
+          <div class="evo-rays"></div>
+          <div class="evo-whiteout" id="dexWhiteout"></div>
+          <div class="evo-whos-that" id="dexWhosThat">❓ 我是谁？！</div>
+          <span class="photo-tag" id="dexLv">LV.5</span>
+          <img id="dexImg" src="" alt="成长进化照" />
+        </div>
+
+        <div class="subphoto-bar" id="dexSubPhotos"></div>
+        <div class="photo-caption" id="dexNote"></div>
+
+        <div class="card-actions">
+          <button id="btnEvolve" class="action-btn primary">✨ 触发宝可梦进化！</button>
+          <button id="btnClosePokedex" class="action-btn secondary">返回游戏</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 亲友动态祝福墙弹窗（借鉴 BlessingWall-Vue） -->
+  <div id="blessingModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="invite-card blessing-card-modal">
+      <button class="close-x" id="closeBlessing" aria-label="关闭">&times;</button>
+      <div class="invite-inner-border">
+        <div class="invite-badge">亲友祝福墙</div>
+        <h3 style="margin: 4px 0 4px; color: #a8202b;">写给林小满 ♥ 苏晴的新婚祝福</h3>
+        <div id="blessingWallGrid" class="blessing-wall-grid"></div>
+        <div class="blessing-form">
+          <input id="blessingAuthor" class="blessing-input" type="text" maxlength="16" placeholder="你的称呼（如：高中同学小王 / 亲友）" />
+          <input id="blessingText" class="blessing-input" type="text" maxlength="60" placeholder="写一句给林小满和苏晴的新婚祝福吧~" />
+        </div>
+        <div class="card-actions">
+          <button id="btnSendBlessing" class="action-btn primary">🎉 贴上祝福墙</button>
+          <button id="btnCloseBlessing" class="action-btn secondary">返回游戏</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 专属邀请海报 & 二维码生成弹窗 -->
+  <div id="qrModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="invite-card poster-card-modal">
+      <button class="close-x" id="closeQr" aria-label="关闭">&times;</button>
+      <div class="invite-inner-border">
+        <div class="invite-badge">分享邀请海报</div>
+        <div class="pokedex-tabs" style="margin-bottom: 10px;">
+          <button id="tabPosterView" class="pokedex-tab active">🖼️ 专属邀请海报</button>
+          <button id="tabQrView" class="pokedex-tab">📱 纯囍字二维码</button>
+        </div>
+
+        <input id="qrUrlInput" class="qr-url-input" type="text" placeholder="输入正式网址，回车重新生成" />
+
+        <!-- 视图 1：高定红金竖版邀请海报（支持长按保存或一键下载发微信群/朋友圈！） -->
+        <div id="posterViewBox" class="poster-view-box">
+          <img id="posterPreviewImg" class="poster-preview-img" src="" alt="林小满与苏晴婚礼邀请海报" />
+          <canvas id="posterCanvas" width="750" height="1220" style="display: none;"></canvas>
+          <p class="poster-tip">✨ 手机可长按上方海报直接保存，发微信群 / 朋友圈超体面！</p>
+        </div>
+
+        <!-- 视图 2：纯囍字二维码（适合印在纸质请柬或桌牌上） -->
+        <div id="qrOnlyBox" style="display: none;">
+          <div class="qr-preview-wrap">
+            <canvas id="qrCanvas" width="220" height="220"></canvas>
+          </div>
+          <p class="poster-tip">适合下载高清 PNG 印在纸质请柬或迎宾立牌上</p>
+        </div>
+
+        <div class="card-actions">
+          <button id="btnRegenQr" class="action-btn secondary">🔄 重新生成</button>
+          <button id="btnDownloadQr" class="action-btn primary">⬇ 下载高清海报 PNG</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 日本富士山求婚现场原版视频弹窗 -->
+  <div id="videoModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="invite-card video-card-modal">
+      <button class="close-x" id="closeVideo" aria-label="关闭">&times;</button>
+      <div class="invite-inner-border">
+        <div class="invite-badge">求婚实拍珍藏</div>
+        <h3 style="margin: 4px 0 8px; color: #a8202b;">日本富士山湖畔 · 求婚现场原版视频</h3>
+        <div class="video-stage">
+          <video id="fujiVideoEl" controls playsinline webkit-playsinline preload="metadata" poster="./assets/photos/fuji_ring.jpg">
+            <source src="./assets/video/fuji_proposal.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <p class="photo-caption" style="margin: 8px 0 12px;">
+          清晨的河口湖畔，以富士山为证，林小满单膝跪地向苏晴女士许下永恒誓约！
+        </p>
+        <div class="card-actions">
+          <button id="btnCloseVideo" class="action-btn primary">✨ 看完啦，返回继续</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./config.js?v=20261224"></script>
+  <script src="./src/audio.js?v=20261224"></script>
+  <script src="./src/sprites.js?v=20261224"></script>
+  <script src="./src/engine.js?v=20261224b"></script>
+  <script src="./src/qrcode.js?v=20261224"></script>
+  <script src="./src/app.js?v=20261224b"></script>
+</body>
+</html>
